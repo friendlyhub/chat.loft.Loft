@@ -35,7 +35,8 @@
         "install -Dm755 flatpak/loft-launcher.sh /app/bin/loft",
         "install -Dm644 data/chat.loft.Loft.desktop /app/share/applications/chat.loft.Loft.desktop",
         "install -Dm644 data/chat.loft.Loft.metainfo.xml /app/share/metainfo/chat.loft.Loft.metainfo.xml",
-        "install -Dm644 build/icon.png /app/share/icons/hicolor/512x512/apps/chat.loft.Loft.png"
+        "install -Dm644 build/icon.png /app/share/icons/hicolor/512x512/apps/chat.loft.Loft.png",
+        "install -Dm644 data/chat.loft.Loft.service /app/share/dbus-1/services/chat.loft.Loft.service"
       ],
       "build-options": {
         "env": {
@@ -48,7 +49,7 @@
       "name": "loft",
       "sources": [
         {
-          "tag": "v1.1.0",
+          "tag": "v1.2.0",
           "type": "git",
           "url": "https://github.com/keithvassallomt/loft.git"
         },
